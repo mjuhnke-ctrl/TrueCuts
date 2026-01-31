@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Confirmed | TrueCuts Meat Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <style>
+    .success-page {
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 48px 20px;
+    }
+    .success-card {
+      background: var(--color-bg-card);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: 48px 32px;
+      max-width: 500px;
+      width: 100%;
+    }
+    .success-icon {
+      width: 72px;
+      height: 72px;
+      background: rgba(90, 173, 106, 0.15);
+      border: 2px solid var(--color-success);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+      font-size: 32px;
+      color: var(--color-success);
+    }
+    .success-card h1 {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      color: var(--color-text);
+      margin-bottom: 12px;
+    }
+    .success-card p {
+      color: var(--color-text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 8px;
+    }
+    .success-details {
+      background: var(--color-bg);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin: 24px 0;
+      text-align: left;
+    }
+    .success-details p {
+      font-size: 0.85rem;
+      margin-bottom: 4px;
+    }
+    .success-details strong {
+      color: var(--color-accent);
+    }
+    .back-link {
+      display: inline-block;
+      margin-top: 24px;
+      color: var(--color-accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .back-link:hover {
+      color: var(--color-accent-hover);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="logo">TRUECUTS</div>
+      <div class="tagline">Local Craft Meats</div>
+    </div>
+  </header>
+
+  <div class="success-page">
+    <div class="success-card">
+      <div class="success-icon">&#10003;</div>
+      <h1>Order Confirmed!</h1>
+      <p>Thank you for your order. Your custom box is being prepared.</p>
+      <p>You'll receive a confirmation email from Stripe with your receipt.</p>
+
+      <div class="success-details" id="order-details" style="display:none;">
+        <p><strong>Order ID:</strong> <span id="detail-session"></span></p>
+      </div>
+
+      <p style="font-size: 0.85rem; color: var(--color-text-dim);">
+        We'll reach out to confirm your pickup or delivery details. If you have questions, contact us directly.
+      </p>
+
+      <a href="/custom-box" class="back-link">&larr; Build Another Box</a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 TrueCuts Meat Co. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Show session ID if present in URL
+    const params = new URLSearchParams(window.location.search);
+    const sessionId = params.get('session_id');
+    if (sessionId) {
+      document.getElementById('order-details').style.display = 'block';
+      document.getElementById('detail-session').textContent = sessionId.slice(0, 20) + '...';
+    }
+  </script>
+</body>
+</html>

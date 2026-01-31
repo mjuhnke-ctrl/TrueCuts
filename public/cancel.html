@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Canceled | TrueCuts Meat Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <style>
+    .cancel-page {
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 48px 20px;
+    }
+    .cancel-card {
+      background: var(--color-bg-card);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: 48px 32px;
+      max-width: 500px;
+      width: 100%;
+    }
+    .cancel-icon {
+      width: 72px;
+      height: 72px;
+      background: rgba(224, 85, 85, 0.1);
+      border: 2px solid var(--color-text-dim);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+      font-size: 28px;
+      color: var(--color-text-muted);
+    }
+    .cancel-card h1 {
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      color: var(--color-text);
+      margin-bottom: 12px;
+    }
+    .cancel-card p {
+      color: var(--color-text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 8px;
+    }
+    .return-button {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 14px 32px;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--color-bg);
+      background: var(--color-accent);
+      border: none;
+      border-radius: var(--radius);
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+    .return-button:hover {
+      background: var(--color-accent-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 4px 16px rgba(200, 148, 90, 0.3);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="logo">TRUECUTS</div>
+      <div class="tagline">Local Craft Meats</div>
+    </div>
+  </header>
+
+  <div class="cancel-page">
+    <div class="cancel-card">
+      <div class="cancel-icon">&#10005;</div>
+      <h1>Payment Canceled</h1>
+      <p>No worries — your selections weren't lost. Head back and complete your order when you're ready.</p>
+      <p style="font-size: 0.85rem; color: var(--color-text-dim);">
+        No charges were made to your card.
+      </p>
+      <a href="/custom-box" class="return-button">Back to Build Your Box</a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 TrueCuts Meat Co. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

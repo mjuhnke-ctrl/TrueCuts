@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Build Your Box | TrueCuts Meat Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="logo">TRUECUTS</div>
+      <div class="tagline">Local Craft Meats</div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Build Your Box</h1>
+      <p class="hero-subtitle">Hand-pick your favorite cuts. One flat price.</p>
+      <div class="price-badge">
+        <span class="price-amount">$125</span>
+        <span class="price-detail">8 premium cuts, your&nbsp;choice</span>
+      </div>
+      <div class="hero-features">
+        <div class="feature">
+          <span class="feature-icon">&#10003;</span>
+          <span>Choose 3 Beef + 5 Pork</span>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">&#10003;</span>
+          <span>Locally Raised & Processed</span>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">&#10003;</span>
+          <span>Freezer-Ready Packaging</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Selection Form -->
+  <section class="selection-section" id="build-box">
+    <div class="container">
+      <form id="box-form" novalidate>
+
+        <!-- Beef Section -->
+        <div class="category-block">
+          <div class="category-header">
+            <div>
+              <h2>Beef Selections</h2>
+              <p class="category-rule">Choose exactly 3 &mdash; max 1 premium cut</p>
+            </div>
+            <div class="counter" id="beef-counter">
+              <span class="counter-current" id="beef-count">0</span>
+              <span class="counter-sep">/</span>
+              <span class="counter-total">3</span>
+            </div>
+          </div>
+
+          <div class="error-message" id="beef-error"></div>
+
+          <div class="items-grid" id="beef-grid">
+            <!-- Beef items rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Pork Section -->
+        <div class="category-block">
+          <div class="category-header">
+            <div>
+              <h2>Pork Selections</h2>
+              <p class="category-rule">Choose exactly 5 &mdash; max 1 premium cut</p>
+            </div>
+            <div class="counter" id="pork-counter">
+              <span class="counter-current" id="pork-count">0</span>
+              <span class="counter-sep">/</span>
+              <span class="counter-total">5</span>
+            </div>
+          </div>
+
+          <div class="error-message" id="pork-error"></div>
+
+          <div class="items-grid" id="pork-grid">
+            <!-- Pork items rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Delivery Preference -->
+        <div class="category-block delivery-block">
+          <h2>Delivery Preference</h2>
+          <div class="delivery-options">
+            <label class="delivery-option">
+              <input type="radio" name="delivery" value="pickup" checked>
+              <span class="delivery-label">Local Pickup</span>
+            </label>
+            <label class="delivery-option">
+              <input type="radio" name="delivery" value="delivery">
+              <span class="delivery-label">Delivery</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Summary and Pay Button -->
+        <div class="checkout-block">
+          <div class="summary" id="summary">
+            <p id="summary-text">Select your cuts above to continue.</p>
+          </div>
+          <div class="error-message" id="form-error"></div>
+          <button type="submit" class="pay-button" id="pay-button" disabled>
+            <span class="pay-button-text">Pay $125</span>
+            <span class="pay-button-loading" style="display:none;">Processing...</span>
+          </button>
+          <p class="secure-note">Secure checkout powered by Stripe</p>
+        </div>
+
+      </form>
+    </div>
+  </section>
+
+  <!-- Trust / Info Section -->
+  <section class="trust-section">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-item">
+          <h3>Farm to Freezer</h3>
+          <p>All cuts are locally raised, hand-processed, and vacuum-sealed for maximum freshness.</p>
+        </div>
+        <div class="trust-item">
+          <h3>Freezer Ready</h3>
+          <p>Every item is individually wrapped and labeled. Goes straight from your door to your freezer.</p>
+        </div>
+        <div class="trust-item">
+          <h3>No Subscriptions</h3>
+          <p>One box, one price. No recurring charges, no commitments. Order again when you're ready.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 TrueCuts Meat Co. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
